@@ -1,0 +1,25 @@
+import turtle
+flower = turtle.Turtle()
+flower.color("pink")
+
+
+flower.circle(50)
+flower.left(60)
+flower.circle(50)
+flower.left(60)
+flower.circle(50)
+flower.left(60)
+flower.circle(50)
+flower.left(60)
+flower.circle(50)
+flower.left(60)
+flower.circle(50)
+flower.penup()
+flower.goto(0, 0)
+flower.dot(25,"yellow")
+flower.goto(0, 50)
+flower.setheading(270)
+flower.pendown()
+flower.color
+flower.forward(150)
+turtle.done()
